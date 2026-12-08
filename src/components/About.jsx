@@ -17,10 +17,14 @@ function About() {
           <h3>Building My Journey in Technology</h3>
 
           <p>
-            I'm an IT undergraduate passionate about technology,
-            software development, and continuous learning.
-            I enjoy exploring new technologies and developing
-            applications that solve real-world problems.
+           I'm a Computer Science and Technology undergraduate 
+           passionate about software engineering, full-stack development, 
+           and continuous learning. I enjoy exploring new technologies and 
+           building applications that solve real-world problems.
+          My current focus is strengthening my full-stack development skills while 
+          expanding my knowledge of cybersecurity and secure software development.
+          I believe in learning through practical 
+          experience, embracing new challenges, and continuously improving my technical skills to grow as a software engineer.
           </p>
 
           <p>

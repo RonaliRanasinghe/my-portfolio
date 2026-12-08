@@ -13,7 +13,7 @@ function Skills() {
     {
       icon: <Code2 size={28} />,
       title: "Programming Languages",
-      skills: ["Java", "JavaScript", "HTML", "CSS"]
+      skills: ["Java","Python","JavaScript", "HTML", "CSS"]
     },
     {
       icon: <Monitor size={28} />,

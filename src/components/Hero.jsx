@@ -22,9 +22,11 @@ function Hero() {
         <h2>Aspiring Software Engineer</h2>
 
         <p className="hero-description">
-          Interested in Cybersecurity & Secure Software Development.
-          Passionate about building useful applications, learning new
-          technologies, and solving real-world problems.
+         
+
+Interested in Full-Stack Development, Cybersecurity, and Secure Software Development.
+ Passionate about building user-friendly applications, exploring new technologies, and solving 
+ real-world problems through innovative software solutions.
         </p>
 
         <div className="hero-buttons">

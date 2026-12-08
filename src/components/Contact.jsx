@@ -1,5 +1,5 @@
 
-import { Mail, Send } from "lucide-react";
+import { Mail } from "lucide-react";
 
 function Contact() {
   return (
