@@ -20,9 +20,9 @@ function Contact() {
           <h3>Let's talk about opportunities</h3>
 
           <p>
-            Feel free to contact me if you would like to
-            discuss software development, cybersecurity,
-            or potential opportunities.
+           I'm always happy to connect with fellow developers, 
+           explore new ideas, and discuss software engineering, 
+           full-stack development, and cybersecurity.
           </p>
 
           <a
@@ -62,9 +62,10 @@ function Contact() {
         </div>
 
         <div className="contact-message">
-          <h3>Have a project in mind?</h3>
+          <h3>Have an opportunity or idea?</h3>
           <p>
-            Send me an email and let's start a conversation.
+            I'd love to hear from you! Feel free to reach out through WhatsApp or email. 
+            Let's connect and explore how we can work together.
           </p>
 
         

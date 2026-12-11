@@ -23,7 +23,7 @@ function Skills() {
     {
       icon: <Terminal size={28} />,
       title: "Backend Development",
-      skills: ["Spring Boot", "REST APIs"]
+      skills: ["Spring Boot", "REST APIs", "PHP"]
     },
     {
       icon: <Database size={28} />,

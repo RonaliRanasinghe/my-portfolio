@@ -59,41 +59,21 @@ Interested in Full-Stack Development, Cybersecurity, and Secure Software Develop
       </motion.div>
 
       {/* Right Side - Profile Image and Code Card */}
-      <motion.div
-        className="hero-visual"
-        initial={{ opacity: 0, scale: 0.8 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.8 }}
-      >
-        <div className="hero-image">
-          <div className="hero-image-wrapper">
-            <img
-              src={profileImage}
-              alt="Ronali Ranasinghe - Aspiring Software Engineer"
-            />
-          </div>
-        </div>
-
-        <div className="hero-circle">
-          <div className="code-card">
-            <span className="code-dot"></span>
-            <span className="code-dot"></span>
-            <span className="code-dot"></span>
-
-            <pre>
-{`const developer = {
-  name: "Ronali",
-  role: "Software Engineer",
-  interests: [
-    "Development",
-    "Cybersecurity"
-  ],
-  mindset: "Always Learning"
-};`}
-            </pre>
-          </div>
-        </div>
-      </motion.div>
+  <motion.div
+  className="hero-visual"
+  initial={{ opacity: 0, scale: 0.8 }}
+  animate={{ opacity: 1, scale: 1 }}
+  transition={{ duration: 0.8 }}
+>
+  <div className="hero-image">
+    <div className="hero-image-wrapper">
+      <img
+        src={profileImage}
+        alt="Ronali Ranasinghe - Aspiring Software Engineer"
+      />
+    </div>
+  </div>
+</motion.div>
     </section>
   );
 }
